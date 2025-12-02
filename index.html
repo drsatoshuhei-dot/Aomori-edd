@@ -1,0 +1,1043 @@
+<html>
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=utf-8">
+<meta name=Generator content="Microsoft Word 15 (filtered)">
+<style>
+<!--
+ /* Font Definitions */
+ @font-face
+	{font-family:"ＭＳ ゴシック";
+	panose-1:2 11 6 9 7 2 5 8 2 4;}
+@font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:游明朝;
+	panose-1:2 2 4 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:"\@ＭＳ ゴシック";
+	panose-1:2 11 6 9 7 2 5 8 2 4;}
+@font-face
+	{font-family:"\@游明朝";}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin:0mm;
+	text-align:justify;
+	text-justify:inter-ideograph;
+	font-size:10.5pt;
+	font-family:"游明朝",serif;}
+.MsoChpDefault
+	{font-family:"游明朝",serif;}
+ /* Page Definitions */
+ @page WordSection1
+	{size:595.0pt 842.0pt;
+	margin:99.25pt 30.0mm 30.0mm 30.0mm;
+	layout-grid:18.0pt;}
+div.WordSection1
+	{page:WordSection1;}
+-->
+</style>
+
+</head>
+
+<body lang=JA style='word-wrap:break-word;text-justify-trim:punctuation'>
+
+<div class=WordSection1 style='layout-grid:18.0pt'>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>&lt;!DOCTYPE
+html&gt;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>&lt;html
+lang=&quot;ja&quot;&gt;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>&lt;head&gt;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>&lt;meta
+charset=&quot;UTF-8&quot;&gt;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>&lt;title&gt;</span><span
+style='font-size:10.0pt;font-family:"ＭＳ ゴシック";color:black'>青森県産婦人科医会</span><span
+style='font-size:10.0pt;font-family:"Courier New";color:black'> </span><span
+style='font-size:10.0pt;font-family:"ＭＳ ゴシック";color:black'>高精度分娩予定日計算機</span><span
+lang=EN-US style='font-size:10.0pt;font-family:"Courier New";color:black'>&lt;/title&gt;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>&lt;meta
+name=&quot;viewport&quot; content=&quot;width=device-width,
+initial-scale=1.0&quot;&gt;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>&lt;style&gt;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>  body
+{font-family:sans-serif;background:#f0f8ff;margin:0;padding:15px;}</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>  .container
+{max-width:750px;margin:0
+auto;background:white;border-radius:20px;padding:30px;box-shadow:0 10px 30px
+rgba(0,0,0,0.1);}</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>  .logo
+{font-size:70px;text-align:center;margin-bottom:10px;}</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>  h1
+{text-align:center;color:#c62828;font-size:28px;margin:0 0 30px;}</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>  .section
+{background:#fff8e1;padding:20px;border-radius:15px;margin-bottom:20px;border-left:8px
+solid #ff6d00;}</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>  .section h2
+{margin:0 0 15px;color:#d84315;font-size:19px;}</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>  label
+{display:block;margin:12px 0 6px;font-weight:bold;}</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>  input, select
+{width:100%;padding:14px;border:2px solid
+#ddd;border-radius:10px;font-size:17px;box-sizing:border-box;}</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>  .btns
+{display:flex;gap:15px;margin:30px 0;}</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>  button
+{flex:1;padding:18px;border:none;border-radius:12px;color:white;font-size:20px;font-weight:bold;cursor:pointer;}</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>  .calc
+{background:#d32f2f;}</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>  .reset
+{background:#e65100;}</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>  .print
+{background:#2e7d32;margin-top:15px;}</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>  #result
+{margin-top:40px;padding:40px;background:#fff8e1;border:6px double
+#ff6d00;border-radius:20px;text-align:center;display:none;}</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>  .edd
+{font-size:70px;font-weight:900;color:#b71c1c;margin:30px 0;}</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>  .source
+{font-size:22px;background:white;padding:20px;border-radius:12px;margin:30px
+0;}</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>  .week
+{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin:40px 0;}</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>  .col
+{background:white;padding:25px;border-radius:15px;}</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>  .col h3
+{text-align:center;color:#d32f2f;font-size:24px;margin-bottom:20px;border-bottom:3px
+solid #ff9800;}</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>  .item
+{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px
+solid #ffccbc;font-size:17px;}</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>  .note
+{margin-top:50px;padding:25px;background:#ffebee;border:4px solid
+#c62828;border-radius:15px;color:#b71c1c;font-size:21px;font-weight:bold;}</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>  .printinfo
+{font-size:26px;color:#d32f2f;font-weight:bold;margin:20px 0;}</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>  @media print
+{body *{visibility:hidden;}#result,#result
+*{visibility:visible;}#result{position:absolute;left:0;top:0;width:100%;background:white;padding:40px;}.printinfo{top:10mm;right:15mm;position:fixed;}}</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>&lt;/style&gt;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>&lt;/head&gt;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>&nbsp;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>&lt;body&gt;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>&lt;div
+class=&quot;container&quot;&gt;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>  &lt;div
+class=&quot;logo&quot;&gt;Apple&lt;/div&gt;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>  &lt;h1&gt;</span><span
+style='font-size:10.0pt;font-family:"ＭＳ ゴシック";color:black'>青森県産婦人科医会</span><span
+lang=EN-US style='font-size:10.0pt;font-family:"Courier New";color:black'>&lt;br&gt;</span><span
+style='font-size:10.0pt;font-family:"ＭＳ ゴシック";color:black'>高精度分娩予定日計算機</span><span
+lang=EN-US style='font-size:10.0pt;font-family:"Courier New";color:black'>&lt;/h1&gt;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>&nbsp;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>  &lt;div
+class=&quot;section&quot;&gt;&lt;h2&gt;1 </span><span style='font-size:10.0pt;
+font-family:"ＭＳ ゴシック";color:black'>ダイアモンドリングサイン（胎芽</span><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>8mm</span><span
+style='font-size:10.0pt;font-family:"ＭＳ ゴシック";color:black'>以下）</span><span
+lang=EN-US style='font-size:10.0pt;font-family:"Courier New";color:black'>&lt;/h2&gt;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>   
+&lt;label&gt;</span><span style='font-size:10.0pt;font-family:"ＭＳ ゴシック";
+color:black'>測定日</span><span lang=EN-US style='font-size:10.0pt;font-family:
+"Courier New";color:black'>&lt;/label&gt;&lt;input type=&quot;date&quot;
+id=&quot;ringDate&quot;&gt;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>   
+&lt;label&gt;</span><span style='font-size:10.0pt;font-family:"ＭＳ ゴシック";
+color:black'>胎芽サイズ（</span><span lang=EN-US style='font-size:10.0pt;font-family:
+"Courier New";color:black'>mm</span><span style='font-size:10.0pt;font-family:
+"ＭＳ ゴシック";color:black'>）</span><span lang=EN-US style='font-size:10.0pt;
+font-family:"Courier New";color:black'>&lt;/label&gt;&lt;input
+type=&quot;number&quot; step=&quot;0.1&quot; id=&quot;ringSize&quot;
+placeholder=&quot;</span><span style='font-size:10.0pt;font-family:"ＭＳ ゴシック";
+color:black'>例：</span><span lang=EN-US style='font-size:10.0pt;font-family:
+"Courier New";color:black'>2.3&quot;&gt;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>  &lt;/div&gt;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>&nbsp;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>  &lt;div
+class=&quot;section&quot;&gt;&lt;h2&gt;2 </span><span style='font-size:10.0pt;
+font-family:"ＭＳ ゴシック";color:black'>体外受精（</span><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>IVF-ET</span><span
+style='font-size:10.0pt;font-family:"ＭＳ ゴシック";color:black'>）</span><span
+lang=EN-US style='font-size:10.0pt;font-family:"Courier New";color:black'>&lt;/h2&gt;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>   
+&lt;label&gt;</span><span style='font-size:10.0pt;font-family:"ＭＳ ゴシック";
+color:black'>胚移植日</span><span lang=EN-US style='font-size:10.0pt;font-family:
+"Courier New";color:black'>&lt;/label&gt;&lt;input type=&quot;date&quot;
+id=&quot;ivfDate&quot;&gt;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>   
+&lt;label&gt;</span><span style='font-size:10.0pt;font-family:"ＭＳ ゴシック";
+color:black'>胚ステージ</span><span lang=EN-US style='font-size:10.0pt;font-family:
+"Courier New";color:black'>&lt;/label&gt;&lt;select
+id=&quot;ivfStage&quot;&gt;&lt;option value=&quot;&quot;&gt;</span><span
+style='font-size:10.0pt;font-family:"ＭＳ ゴシック";color:black'>選択</span><span
+lang=EN-US style='font-size:10.0pt;font-family:"Courier New";color:black'>&lt;/option&gt;&lt;option
+value=&quot;day5&quot;&gt;</span><span style='font-size:10.0pt;font-family:
+"ＭＳ ゴシック";color:black'>胚盤胞</span><span lang=EN-US style='font-size:10.0pt;
+font-family:"Courier New";color:black'>&lt;/option&gt;&lt;option
+value=&quot;day3&quot;&gt;3</span><span style='font-size:10.0pt;font-family:
+"ＭＳ ゴシック";color:black'>日目胚</span><span lang=EN-US style='font-size:10.0pt;
+font-family:"Courier New";color:black'>&lt;/option&gt;&lt;/select&gt;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>  &lt;/div&gt;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>&nbsp;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>  &lt;div
+class=&quot;section&quot;&gt;&lt;h2&gt;3 </span><span style='font-size:10.0pt;
+font-family:"ＭＳ ゴシック";color:black'>人工授精（</span><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>AIH</span><span
+style='font-size:10.0pt;font-family:"ＭＳ ゴシック";color:black'>）</span><span
+lang=EN-US style='font-size:10.0pt;font-family:"Courier New";color:black'>&lt;/h2&gt;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>   
+&lt;label&gt;</span><span style='font-size:10.0pt;font-family:"ＭＳ ゴシック";
+color:black'>人工授精日</span><span lang=EN-US style='font-size:10.0pt;font-family:
+"Courier New";color:black'>&lt;/label&gt;&lt;input type=&quot;date&quot;
+id=&quot;aihDate&quot;&gt;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>  &lt;/div&gt;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>&nbsp;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>  &lt;div
+class=&quot;section&quot;&gt;&lt;h2&gt;4 </span><span style='font-size:10.0pt;
+font-family:"ＭＳ ゴシック";color:black'>大横径（</span><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>BPD</span><span
+style='font-size:10.0pt;font-family:"ＭＳ ゴシック";color:black'>）</span><span
+lang=EN-US style='font-size:10.0pt;font-family:"Courier New";color:black'>18</span><span
+style='font-size:10.0pt;font-family:"ＭＳ ゴシック";color:black'>〜</span><span
+lang=EN-US style='font-size:10.0pt;font-family:"Courier New";color:black'>22mm&lt;/h2&gt;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>   
+&lt;label&gt;</span><span style='font-size:10.0pt;font-family:"ＭＳ ゴシック";
+color:black'>測定日</span><span lang=EN-US style='font-size:10.0pt;font-family:
+"Courier New";color:black'>&lt;/label&gt;&lt;input type=&quot;date&quot;
+id=&quot;bpdDate&quot;&gt;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>   
+&lt;label&gt;BPD</span><span style='font-size:10.0pt;font-family:"ＭＳ ゴシック";
+color:black'>（</span><span lang=EN-US style='font-size:10.0pt;font-family:"Courier New";
+color:black'>mm</span><span style='font-size:10.0pt;font-family:"ＭＳ ゴシック";
+color:black'>）</span><span lang=EN-US style='font-size:10.0pt;font-family:"Courier New";
+color:black'>&lt;/label&gt;&lt;input type=&quot;number&quot;
+step=&quot;0.1&quot; id=&quot;bpd&quot;&gt;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>  &lt;/div&gt;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>&nbsp;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>  &lt;div
+class=&quot;section&quot;&gt;&lt;h2&gt;5 </span><span style='font-size:10.0pt;
+font-family:"ＭＳ ゴシック";color:black'>頭殿長（</span><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>CRL</span><span
+style='font-size:10.0pt;font-family:"ＭＳ ゴシック";color:black'>）</span><span
+lang=EN-US style='font-size:10.0pt;font-family:"Courier New";color:black'>10</span><span
+style='font-size:10.0pt;font-family:"ＭＳ ゴシック";color:black'>〜</span><span
+lang=EN-US style='font-size:10.0pt;font-family:"Courier New";color:black'>25mm&lt;/h2&gt;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>   
+&lt;label&gt;</span><span style='font-size:10.0pt;font-family:"ＭＳ ゴシック";
+color:black'>測定日</span><span lang=EN-US style='font-size:10.0pt;font-family:
+"Courier New";color:black'>&lt;/label&gt;&lt;input type=&quot;date&quot;
+id=&quot;crlDate&quot;&gt;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>   
+&lt;label&gt;CRL</span><span style='font-size:10.0pt;font-family:"ＭＳ ゴシック";
+color:black'>（</span><span lang=EN-US style='font-size:10.0pt;font-family:"Courier New";
+color:black'>mm</span><span style='font-size:10.0pt;font-family:"ＭＳ ゴシック";
+color:black'>）</span><span lang=EN-US style='font-size:10.0pt;font-family:"Courier New";
+color:black'>&lt;/label&gt;&lt;input type=&quot;number&quot;
+step=&quot;0.1&quot; id=&quot;crl&quot;&gt;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>  &lt;/div&gt;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>&nbsp;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>  &lt;div
+class=&quot;section&quot;&gt;&lt;h2&gt;6 </span><span style='font-size:10.0pt;
+font-family:"ＭＳ ゴシック";color:black'>最終月経</span><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>&lt;/h2&gt;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>   
+&lt;label&gt;</span><span style='font-size:10.0pt;font-family:"ＭＳ ゴシック";
+color:black'>最終月経開始日</span><span lang=EN-US style='font-size:10.0pt;font-family:
+"Courier New";color:black'>&lt;/label&gt;&lt;input type=&quot;date&quot;
+id=&quot;lmp&quot;&gt;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>   
+&lt;label&gt;</span><span style='font-size:10.0pt;font-family:"ＭＳ ゴシック";
+color:black'>月経周期</span><span lang=EN-US style='font-size:10.0pt;font-family:
+"Courier New";color:black'>&lt;/label&gt;&lt;input type=&quot;number&quot;
+id=&quot;cycle&quot; value=&quot;28&quot;&gt; </span><span style='font-size:
+10.0pt;font-family:"ＭＳ ゴシック";color:black'>日</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>  &lt;/div&gt;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>&nbsp;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>  &lt;div
+class=&quot;btns&quot;&gt;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>    &lt;button
+class=&quot;calc&quot; onclick=&quot;calc()&quot;&gt;</span><span
+style='font-size:10.0pt;font-family:"ＭＳ ゴシック";color:black'>分娩予定日を計算</span><span
+lang=EN-US style='font-size:10.0pt;font-family:"Courier New";color:black'>&lt;/button&gt;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>    &lt;button
+class=&quot;reset&quot; onclick=&quot;allReset()&quot;&gt;</span><span
+style='font-size:10.0pt;font-family:"ＭＳ ゴシック";color:black'>すべてリセット</span><span
+lang=EN-US style='font-size:10.0pt;font-family:"Courier New";color:black'>&lt;/button&gt;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>  &lt;/div&gt;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>&nbsp;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>  &lt;button
+class=&quot;print&quot; onclick=&quot;window.print()&quot;&gt;</span><span
+style='font-size:10.0pt;font-family:"ＭＳ ゴシック";color:black'>印刷する（</span><span
+lang=EN-US style='font-size:10.0pt;font-family:"Courier New";color:black'>A4</span><span
+style='font-size:10.0pt;font-family:"ＭＳ ゴシック";color:black'>縦</span><span
+lang=EN-US style='font-size:10.0pt;font-family:"Courier New";color:black'> 33%</span><span
+style='font-size:10.0pt;font-family:"ＭＳ ゴシック";color:black'>）</span><span
+lang=EN-US style='font-size:10.0pt;font-family:"Courier New";color:black'>&lt;/button&gt;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>&nbsp;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>  &lt;div
+id=&quot;result&quot;&gt;&lt;/div&gt;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>&lt;/div&gt;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>&nbsp;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>&lt;script&gt;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>const ringTable
+=
+{0.5:40,0.6:40,0.7:40,0.8:40,0.9:40,1.0:40,1.1:41,1.2:41,1.3:41,1.4:41,1.5:41,1.6:42,1.7:42,1.8:42,1.9:42,2.0:42,2.1:43,2.2:43,2.3:43,2.4:43,2.5:43,2.6:44,2.7:44,2.8:44,2.9:44,3.0:44,4.0:45,5.0:46,6.0:47,7.0:48,8.0:49};</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>&nbsp;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>function
+addDays(date,days){</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>  const d = new
+Date(date);</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'> 
+d.setDate(d.getDate() + days);</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>  return d;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>}</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>function fmt(d){</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>  return
+d.toLocaleDateString('ja-JP',{year:'numeric',month:'long',day:'numeric',weekday:'long'});</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>}</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>&nbsp;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>function calc(){</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>  let edd =
+null;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>  let title =
+&quot;&quot;;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>  let detail =
+&quot;&quot;;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>&nbsp;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>  // 1 </span><span
+style='font-size:10.0pt;font-family:"ＭＳ ゴシック";color:black'>ダイアモンドリングサイン</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>  if(document.getElementById('ringSize').value
+&amp;&amp; document.getElementById('ringDate').value){</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>    let mm =
+parseFloat(document.getElementById('ringSize').value);</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>    let days =
+ringTable[Math.round(mm*10)/10];</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>    if(days
+&amp;&amp; mm&lt;=8){</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>      edd =
+addDays(document.getElementById('ringDate').value,280-days);</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>      title =
+&quot;</span><span style='font-size:10.0pt;font-family:"ＭＳ ゴシック";color:black'>【第</span><span
+lang=EN-US style='font-size:10.0pt;font-family:"Courier New";color:black'>1</span><span
+style='font-size:10.0pt;font-family:"ＭＳ ゴシック";color:black'>優先】ダイアモンドリングサイン</span><span
+lang=EN-US style='font-size:10.0pt;font-family:"Courier New";color:black'>&quot;;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>      detail =
+mm+&quot;mm → </span><span style='font-size:10.0pt;font-family:"ＭＳ ゴシック";
+color:black'>妊娠</span><span lang=EN-US style='font-size:10.0pt;font-family:
+"Courier New";color:black'>&quot;+(Math.floor(days/7))+&quot;</span><span
+style='font-size:10.0pt;font-family:"ＭＳ ゴシック";color:black'>週</span><span
+lang=EN-US style='font-size:10.0pt;font-family:"Courier New";color:black'>&quot;+(days%7)+&quot;</span><span
+style='font-size:10.0pt;font-family:"ＭＳ ゴシック";color:black'>日</span><span
+lang=EN-US style='font-size:10.0pt;font-family:"Courier New";color:black'>&quot;;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>     
+show(edd,title,detail);</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>      return;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>    }</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>  }</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>&nbsp;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>  // 2 </span><span
+style='font-size:10.0pt;font-family:"ＭＳ ゴシック";color:black'>体外受精</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'> 
+if(document.getElementById('ivfDate').value &amp;&amp;
+document.getElementById('ivfStage').value){</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>    let days =
+document.getElementById('ivfStage').value===&quot;day5&quot;?263:266;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>    edd =
+addDays(document.getElementById('ivfDate').value,days);</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>    title =
+&quot;</span><span style='font-size:10.0pt;font-family:"ＭＳ ゴシック";color:black'>【第</span><span
+lang=EN-US style='font-size:10.0pt;font-family:"Courier New";color:black'>2</span><span
+style='font-size:10.0pt;font-family:"ＭＳ ゴシック";color:black'>優先】体外受精</span><span
+lang=EN-US style='font-size:10.0pt;font-family:"Courier New";color:black'>&quot;;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>    detail =
+document.getElementById('ivfStage').value===&quot;day5&quot;?&quot;</span><span
+style='font-size:10.0pt;font-family:"ＭＳ ゴシック";color:black'>胚盤胞＋</span><span
+lang=EN-US style='font-size:10.0pt;font-family:"Courier New";color:black'>263</span><span
+style='font-size:10.0pt;font-family:"ＭＳ ゴシック";color:black'>日</span><span
+lang=EN-US style='font-size:10.0pt;font-family:"Courier New";color:black'>&quot;:&quot;3</span><span
+style='font-size:10.0pt;font-family:"ＭＳ ゴシック";color:black'>日目胚＋</span><span
+lang=EN-US style='font-size:10.0pt;font-family:"Courier New";color:black'>266</span><span
+style='font-size:10.0pt;font-family:"ＭＳ ゴシック";color:black'>日</span><span
+lang=EN-US style='font-size:10.0pt;font-family:"Courier New";color:black'>&quot;;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>   
+show(edd,title,detail);</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>    return;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>  }</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>&nbsp;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>  // 3 </span><span
+style='font-size:10.0pt;font-family:"ＭＳ ゴシック";color:black'>人工授精</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'> 
+if(document.getElementById('aihDate').value){</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>    edd =
+addDays(document.getElementById('aihDate').value,266);</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>    title =
+&quot;</span><span style='font-size:10.0pt;font-family:"ＭＳ ゴシック";color:black'>【第</span><span
+lang=EN-US style='font-size:10.0pt;font-family:"Courier New";color:black'>3</span><span
+style='font-size:10.0pt;font-family:"ＭＳ ゴシック";color:black'>優先】人工授精</span><span
+lang=EN-US style='font-size:10.0pt;font-family:"Courier New";color:black'>&quot;;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>    detail =
+&quot;</span><span style='font-size:10.0pt;font-family:"ＭＳ ゴシック";color:black'>人工授精日＋</span><span
+lang=EN-US style='font-size:10.0pt;font-family:"Courier New";color:black'>266</span><span
+style='font-size:10.0pt;font-family:"ＭＳ ゴシック";color:black'>日</span><span
+lang=EN-US style='font-size:10.0pt;font-family:"Courier New";color:black'>&quot;;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>   
+show(edd,title,detail);</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>    return;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>  }</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>&nbsp;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>  // 4 BPD</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'> 
+if(document.getElementById('bpd').value &amp;&amp;
+document.getElementById('bpdDate').value){</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>    let b =
+parseFloat(document.getElementById('bpd').value);</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>    if(b&gt;=18
+&amp;&amp; b&lt;=22){</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>      let weeks
+= 8.5 + (b-10)/3;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>      let days =
+Math.round(weeks*7);</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>      edd =
+addDays(document.getElementById('bpdDate').value,280-days);</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>      title =
+&quot;</span><span style='font-size:10.0pt;font-family:"ＭＳ ゴシック";color:black'>【第</span><span
+lang=EN-US style='font-size:10.0pt;font-family:"Courier New";color:black'>4</span><span
+style='font-size:10.0pt;font-family:"ＭＳ ゴシック";color:black'>優先】大横径（</span><span
+lang=EN-US style='font-size:10.0pt;font-family:"Courier New";color:black'>BPD</span><span
+style='font-size:10.0pt;font-family:"ＭＳ ゴシック";color:black'>）</span><span
+lang=EN-US style='font-size:10.0pt;font-family:"Courier New";color:black'>&quot;;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>      detail =
+b+&quot;mm&quot;;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>     
+show(edd,title,detail);</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>      return;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>    }</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>  }</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>&nbsp;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>  // 5 CRL</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'> 
+if(document.getElementById('crl').value &amp;&amp;
+document.getElementById('crlDate').value){</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>    let c =
+parseFloat(document.getElementById('crl').value);</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>    if(c&gt;=10
+&amp;&amp; c&lt;=25){</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>      let days =
+Math.round(37 + c*1.6);</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>      let temp =
+addDays(document.getElementById('crlDate').value,280-days);</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>     
+if(document.getElementById('lmp').value){</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>        let
+cycle = parseInt(document.getElementById('cycle').value)||28;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>        let
+lmpEdd = addDays(document.getElementById('lmp').value,280+cycle-28);</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>        if(temp
+&lt; lmpEdd){</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>          edd =
+lmpEdd;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>          title
+= &quot;</span><span style='font-size:10.0pt;font-family:"ＭＳ ゴシック";color:black'>【第</span><span
+lang=EN-US style='font-size:10.0pt;font-family:"Courier New";color:black'>5</span><span
+style='font-size:10.0pt;font-family:"ＭＳ ゴシック";color:black'>優先】</span><span
+lang=EN-US style='font-size:10.0pt;font-family:"Courier New";color:black'>CRL</span><span
+style='font-size:10.0pt;font-family:"ＭＳ ゴシック";color:black'>（月経基準）</span><span
+lang=EN-US style='font-size:10.0pt;font-family:"Courier New";color:black'>&quot;;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>          detail
+= &quot;CRL</span><span style='font-size:10.0pt;font-family:"ＭＳ ゴシック";
+color:black'>では</span><span lang=EN-US style='font-size:10.0pt;font-family:
+"Courier New";color:black'>&quot;+fmt(temp)+&quot;</span><span
+style='font-size:10.0pt;font-family:"ＭＳ ゴシック";color:black'>（早すぎるため月経基準）</span><span
+lang=EN-US style='font-size:10.0pt;font-family:"Courier New";color:black'>&quot;;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>         
+show(edd,title,detail);</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>         
+return;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>        }</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>      }</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>      edd =
+temp;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>      title =
+&quot;</span><span style='font-size:10.0pt;font-family:"ＭＳ ゴシック";color:black'>【第</span><span
+lang=EN-US style='font-size:10.0pt;font-family:"Courier New";color:black'>5</span><span
+style='font-size:10.0pt;font-family:"ＭＳ ゴシック";color:black'>優先】胎児頭殿長（</span><span
+lang=EN-US style='font-size:10.0pt;font-family:"Courier New";color:black'>CRL</span><span
+style='font-size:10.0pt;font-family:"ＭＳ ゴシック";color:black'>）</span><span
+lang=EN-US style='font-size:10.0pt;font-family:"Courier New";color:black'>&quot;;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>      detail =
+c+&quot;mm&quot;;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>     
+show(edd,title,detail);</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>      return;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>    }</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>  }</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>&nbsp;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>  // 6 </span><span
+style='font-size:10.0pt;font-family:"ＭＳ ゴシック";color:black'>最終月経</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'> 
+if(document.getElementById('lmp').value){</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>    let cycle =
+parseInt(document.getElementById('cycle').value)||28;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>    edd =
+addDays(document.getElementById('lmp').value,280+cycle-28);</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>    title =
+&quot;</span><span style='font-size:10.0pt;font-family:"ＭＳ ゴシック";color:black'>【第</span><span
+lang=EN-US style='font-size:10.0pt;font-family:"Courier New";color:black'>6</span><span
+style='font-size:10.0pt;font-family:"ＭＳ ゴシック";color:black'>優先】最終月経</span><span
+lang=EN-US style='font-size:10.0pt;font-family:"Courier New";color:black'>&quot;;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>    detail =
+cycle+&quot;</span><span style='font-size:10.0pt;font-family:"ＭＳ ゴシック";
+color:black'>日周期</span><span lang=EN-US style='font-size:10.0pt;font-family:
+"Courier New";color:black'>&quot;;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>   
+show(edd,title,detail);</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>    return;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>  }</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>&nbsp;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>  alert(&quot;</span><span
+style='font-size:10.0pt;font-family:"ＭＳ ゴシック";color:black'>項目を入力してください</span><span
+lang=EN-US style='font-size:10.0pt;font-family:"Courier New";color:black'>&quot;);</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>}</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>&nbsp;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>function
+show(eddDate,title,detail){</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>  let html =
+`&lt;div class=&quot;printinfo&quot;&gt;A4</span><span style='font-size:10.0pt;
+font-family:"ＭＳ ゴシック";color:black'>縦</span><span lang=EN-US style='font-size:
+10.0pt;font-family:"Courier New";color:black'> 33%&lt;/div&gt;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>    &lt;div
+class=&quot;edd&quot;&gt;${fmt(eddDate)}&lt;/div&gt;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>    &lt;div
+style=&quot;font-size:34px;margin:30px;&quot;&gt;&lt;strong&gt;</span><span
+style='font-size:10.0pt;font-family:"ＭＳ ゴシック";color:black'>分娩予定日</span><span
+lang=EN-US style='font-size:10.0pt;font-family:"Courier New";color:black'>&lt;/strong&gt;&lt;/div&gt;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>    &lt;div
+class=&quot;source&quot;&gt;${title}&lt;br&gt;${detail}&lt;/div&gt;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>    &lt;div
+style=&quot;font-size:26px;margin:60px 0
+30px;color:#d32f2f;&quot;&gt;&lt;strong&gt;</span><span style='font-size:10.0pt;
+font-family:"ＭＳ ゴシック";color:black'>妊娠週数カレンダー</span><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>&lt;/strong&gt;&lt;/div&gt;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>    &lt;div
+class=&quot;week&quot;&gt;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>      &lt;div
+class=&quot;col&quot;&gt;&lt;h3&gt;</span><span style='font-size:10.0pt;
+font-family:"ＭＳ ゴシック";color:black'>妊娠初期〜中期</span><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>&lt;/h3&gt;`;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>  for(let
+w=4;w&lt;=22;w++){</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>    let
+d=addDays(eddDate,-(280-w*7));</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>   
+html+=`&lt;div class=&quot;item&quot;&gt;&lt;strong&gt;${w}</span><span
+style='font-size:10.0pt;font-family:"ＭＳ ゴシック";color:black'>週</span><span
+lang=EN-US style='font-size:10.0pt;font-family:"Courier New";color:black'>0</span><span
+style='font-size:10.0pt;font-family:"ＭＳ ゴシック";color:black'>日</span><span
+lang=EN-US style='font-size:10.0pt;font-family:"Courier New";color:black'>&lt;/strong&gt;
+${d.getFullYear()}</span><span style='font-size:10.0pt;font-family:"ＭＳ ゴシック";
+color:black'>年</span><span lang=EN-US style='font-size:10.0pt;font-family:"Courier New";
+color:black'>${d.getMonth()+1}</span><span style='font-size:10.0pt;font-family:
+"ＭＳ ゴシック";color:black'>月</span><span lang=EN-US style='font-size:10.0pt;
+font-family:"Courier New";color:black'>${d.getDate()}</span><span
+style='font-size:10.0pt;font-family:"ＭＳ ゴシック";color:black'>日（</span><span
+lang=EN-US style='font-size:10.0pt;font-family:"Courier New";color:black'>${'</span><span
+style='font-size:10.0pt;font-family:"ＭＳ ゴシック";color:black'>日月火水木金土</span><span
+lang=EN-US style='font-size:10.0pt;font-family:"Courier New";color:black'>'[d.getDay()]}</span><span
+style='font-size:10.0pt;font-family:"ＭＳ ゴシック";color:black'>）</span><span
+lang=EN-US style='font-size:10.0pt;font-family:"Courier New";color:black'>&lt;/div&gt;`;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>  }</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'> 
+html+=`&lt;/div&gt;&lt;div class=&quot;col&quot;&gt;&lt;h3&gt;</span><span
+style='font-size:10.0pt;font-family:"ＭＳ ゴシック";color:black'>妊娠後期〜臨月</span><span
+lang=EN-US style='font-size:10.0pt;font-family:"Courier New";color:black'>&lt;/h3&gt;`;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>  for(let
+w=23;w&lt;=41;w++){</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>    let
+d=addDays(eddDate,-(280-w*7));</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>   
+html+=`&lt;div class=&quot;item&quot;&gt;&lt;strong&gt;${w}</span><span
+style='font-size:10.0pt;font-family:"ＭＳ ゴシック";color:black'>週</span><span
+lang=EN-US style='font-size:10.0pt;font-family:"Courier New";color:black'>0</span><span
+style='font-size:10.0pt;font-family:"ＭＳ ゴシック";color:black'>日</span><span
+lang=EN-US style='font-size:10.0pt;font-family:"Courier New";color:black'>&lt;/strong&gt;
+${d.getFullYear()}</span><span style='font-size:10.0pt;font-family:"ＭＳ ゴシック";
+color:black'>年</span><span lang=EN-US style='font-size:10.0pt;font-family:"Courier New";
+color:black'>${d.getMonth()+1}</span><span style='font-size:10.0pt;font-family:
+"ＭＳ ゴシック";color:black'>月</span><span lang=EN-US style='font-size:10.0pt;
+font-family:"Courier New";color:black'>${d.getDate()}</span><span
+style='font-size:10.0pt;font-family:"ＭＳ ゴシック";color:black'>日（</span><span
+lang=EN-US style='font-size:10.0pt;font-family:"Courier New";color:black'>${'</span><span
+style='font-size:10.0pt;font-family:"ＭＳ ゴシック";color:black'>日月火水木金土</span><span
+lang=EN-US style='font-size:10.0pt;font-family:"Courier New";color:black'>'[d.getDay()]}</span><span
+style='font-size:10.0pt;font-family:"ＭＳ ゴシック";color:black'>）</span><span
+lang=EN-US style='font-size:10.0pt;font-family:"Courier New";color:black'>&lt;/div&gt;`;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>  }</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'> 
+html+=`&lt;/div&gt;&lt;/div&gt;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>    &lt;div
+class=&quot;note&quot;&gt;</span><span style='font-size:10.0pt;font-family:
+"ＭＳ ゴシック";color:black'>正常分娩では</span><span lang=EN-US style='font-size:10.0pt;
+font-family:"Courier New";color:black'>41</span><span style='font-size:10.0pt;
+font-family:"ＭＳ ゴシック";color:black'>週</span><span lang=EN-US style='font-size:
+10.0pt;font-family:"Courier New";color:black'>5</span><span style='font-size:
+10.0pt;font-family:"ＭＳ ゴシック";color:black'>日までに自然に陣痛が来ます</span><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>&lt;/div&gt;`;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>&nbsp;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'> 
+document.getElementById('result').innerHTML = html;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'> 
+document.getElementById('result').style.display = 'block';</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>}</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>&nbsp;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>function
+allReset(){</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'> 
+document.querySelectorAll('input[type=&quot;date&quot;],
+input[type=&quot;number&quot;]').forEach(el=&gt;{</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>   
+if(el.id==='cycle') el.value='28';</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>    else
+el.value='';</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>  });</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>  document.getElementById('ivfStage').selectedIndex
+= 0;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'> 
+document.getElementById('result').style.display='none';</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>}</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>&lt;/script&gt;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>&lt;/body&gt;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US
+style='font-size:10.0pt;font-family:"Courier New";color:black'>&lt;/html&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+
+</div>
+
+</body>
+
+</html>
